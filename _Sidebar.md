@@ -6,7 +6,7 @@
        * [One](One.md)
        * [Three](Three.md)
        * [Two](Two.md)
-   * [Section B](Top/Section_B/Section-B)
+   * [Section B](Top/Section_B/Section-B.md)
        * [One](One.md)
        * [Three](Three.md)
        * [Two](Two.md)
