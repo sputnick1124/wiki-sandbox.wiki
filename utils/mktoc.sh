@@ -1,7 +1,7 @@
-#!/bin/bash
+#!/bin/zsh
 gitroot=$(git rev-parse --show-toplevel)
 wikitop="Top"
-pushd "$gitroot"
+pushd -q "$gitroot"
 
 dirdepth=0
 headname=""
@@ -17,10 +17,10 @@ for dirent in $(find "$wikitop" -type f | sort); do
     if (( $dirdepth != $curr_depth )) || [[ $headname != $hname ]]; then
         printf -v head "%*s" $curr_depth "#"
         head=${head// /\#}
-        printf "%s %s\n" "$head" "$hname"
-        dirdepth=$curr_depth
+        #printf "%s %s\n" "$head" "$hname"
+        dirdepth=$(( $curr_depth - 1 ))
         headname=$hname
     fi
-    printf "%*s [%s](%s)\n" $(( $dirdepth * 4 )) '*' "$lname" "../$dirent"
+    printf "%*s [%s](%s)\n" $(( $dirdepth * 4 )) '*' "$lname" "./$dirent"
 done
-popd
+popd -q
