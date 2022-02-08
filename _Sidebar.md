@@ -1,4 +1,4 @@
-* [Home](Top/Home.md)
+* [[Top/Home.md|Home]]
    * [Section A](Section-A.md)
        * [One](One.md)
        * [Three](Three.md)
