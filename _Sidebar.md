@@ -1,12 +1,12 @@
 * [[Home|/Top/Home.md]]
-   * [Section A](Section-A.md)
+   * [Section A][Section-A.md]
        * [One](One.md)
        * [Three](Three.md)
        * [Two](Two.md)
        * [One](One.md)
        * [Three](Three.md)
        * [Two](Two.md)
-   * [Section B](Section-B.md)
+   * [Section B][Top/Section_B/Section-B.md]
        * [One](One.md)
        * [Three](Three.md)
        * [Two](Two.md)
