@@ -21,6 +21,6 @@ for dirent in $(find "$wikitop" -type f | sort); do
         dirdepth=$(( $curr_depth - 1 ))
         headname=$hname
     fi
-    printf "%*s [%s](%s)\n" $(( $dirdepth * 4 )) '*' "$lname" "$dirent"
+    printf "%*s [%s](%s)\n" $(( $dirdepth * 4 )) '*' "$lname" "$dir/${fname%%.*}"
 done
 popd -q
