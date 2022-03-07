@@ -22,3 +22,6 @@ Bob --> Alice: Another authentication Response
       B-->D;
       C-->D;
 ```
+<<Note("Did you know?", "bell")>>
+
+
