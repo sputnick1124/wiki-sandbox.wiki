@@ -25,3 +25,10 @@ Bob --> Alice: Another authentication Response
 <<Note("Did you know?", "bell")>>
 
 
+
+```md
+<details>
+ <summary>Summary Goes Here</summary>
+ ...this is hidden, collapsable content...
+</details>
+```
