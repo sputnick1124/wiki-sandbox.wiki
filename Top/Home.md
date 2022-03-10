@@ -39,4 +39,6 @@ Publish?
 
 Nope. Try again
 
-Cache problems? 
+Cache problems?
+
+Probably helps to install first
